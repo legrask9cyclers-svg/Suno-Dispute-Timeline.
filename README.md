@@ -14,6 +14,28 @@ Updated December 15, 2026. This is a redacted account of an unresolved consumer 
 
 **Current status:** Open. No substantive human refund decision or approval was found as of the update.
 
+## Redacted summary of Suno responses
+
+The following covers both material responses located as of December 15, 2026. These are summaries, not verbatim correspondence. Both emails disclosed that an AI support assistant generated the reply and that it could make mistakes.
+
+### December 15, 2026 — 9:22 a.m. Eastern: Billing and download access
+
+- Suno acknowledged the complaint and said a billing specialist would follow up in the same email thread about the refund request and download access.
+- Suno described Pro as including 20 monthly downloads. It said the allowance resets on the billing date, unused downloads do not carry over, and additional downloads may be purchased.
+- Regarding a recording that needed editing, Suno said a downloaded file may be edited by the subscriber, but its team does not perform requested track edits or trims.
+- The reply did not approve or refuse the requested refund, restore download access, or resolve the dispute.
+
+### December 15, 2026 — 9:25 a.m. Eastern: Commercial-use licensing
+
+- Suno stated that one recording was generated during an active paid subscription and had commercial-use permission under its terms. It stated that commercial use can include distribution, monetization, and games or video, without a royalty share owed to Suno.
+- Suno stated that an earlier recording had been generated after a previous paid subscription expired and did not automatically qualify for the paid-generation route to commercial use.
+- The AI reply stated that a qualifying download while subscribed, or a separately purchased download, could attach commercial-use rights to an earlier recording. It suggested waiting until the download allowance resets or purchasing an additional download.
+- Suno described the subscriber as the owner of the recordings on the account, while distinguishing the contractual commercial-use license from eligibility for copyright protection.
+- The reply explicitly did not constitute a written license grant for the earlier recording. Human confirmation of the terms and their application has been requested.
+- This licensing reply did not resolve the refund dispute.
+
+These are Suno's automated statements and are not independent verification of its terms or copyright law. The original messages are retained privately.
+
 ## Evidence handling
 Source correspondence and billing records are retained privately for review by the subscriber and authorized legal counsel. This public record omits names, account identifiers, email addresses, receipt/order numbers, payment information, song links, original lyrics, private correspondence, and any unverified valuation of damages.
 
