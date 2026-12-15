@@ -40,3 +40,7 @@ These are Suno's automated statements and are not independent verification of it
 Source correspondence and billing records are retained privately for review by the subscriber and authorized legal counsel. This public record omits names, account identifiers, email addresses, receipt/order numbers, payment information, song links, original lyrics, private correspondence, and any unverified valuation of damages.
 
 Statements attributed to the subscriber or support are descriptions of their respective positions, not independent verification of policy, rights, or legal liability. Updates should be based on new documented facts, never speculation.
+
+## Subsequent updates
+
+- December 15, 2026 — The subscriber notified Suno of this public redacted timeline and invited corrections to any factual inaccuracies. The refund and download-access requests remained unresolved at that point.
