@@ -44,3 +44,5 @@ Statements attributed to the subscriber or support are descriptions of their res
 ## Subsequent updates
 
 - December 15, 2026 — The subscriber notified Suno of this public redacted timeline and invited corrections to any factual inaccuracies. The refund and download-access requests remained unresolved at that point.
+
+- December 16, 2026 — The subscriber sent a follow-up with a supporting evidence summary, reiterating the refund, download-access, preservation, and human-response requests. No substantive response was identified as of this update.
