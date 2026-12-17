@@ -50,3 +50,5 @@ Statements attributed to the subscriber or support are descriptions of their res
 - December 16, 2026 — Two further replies identified themselves as AI-generated. Suno stated that it could not grant a bulk download unlock and described paid-plan download options. Suno later stated that it had processed a refund for the most recent subscription period and cancelled the subscription, with continued library streaming and sharing. A Google Play cancellation receipt independently records the refund action for that period. The subscriber's wider refund and download-access requests remain unresolved; no human determination was identified.
 
 - December 16, 2026 — Following the automated responses, the subscriber sent a further request for a human review and reiterated the December 22 response deadline. No substantive human determination was identified at that point.
+
+- December 17, 2026 — Suno Support reported that the refund request had been escalated for further review. No resolution timeframe or refund decision was provided; the download-access and preservation issues remained unresolved.
